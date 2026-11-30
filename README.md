@@ -3,12 +3,12 @@
 **Riwayat scan CVE image ini: [CVE-History.md](CVE-History.md)** — ringkasan terakhir:
 
 <!-- cve-summary:start -->
-Diperbarui otomatis: **2026-11-24** (workflow `security-scan.yml`, sumber: `CVE-History.md`)
+Diperbarui otomatis: **2026-11-30** (workflow `security-scan.yml`, sumber: `CVE-History.md`)
 
 | Image | Digest | Alpine | CVE unik | CRITICAL | HIGH | MEDIUM | LOW | Ada patch |
 |---|---|---|---|---|---|---|---|---|
-| `ferilagi/webserver:latest` | `d6f307b03ded` | alpine 3.23.7 | 160 | 6 | 88 | 55 | 11 | 160 |
-| `ferilagi/webserver:php8.4.27` | `1cf4bd8a319d` | alpine 3.23.7 | 141 | 6 | 82 | 43 | 10 | 141 |
+| `ferilagi/webserver:latest` | `d6f307b03ded` | alpine 3.23.7 | 177 | 6 | 95 | 62 | 14 | 177 |
+| `ferilagi/webserver:php8.4.27` | `1cf4bd8a319d` | alpine 3.23.7 | 158 | 6 | 89 | 50 | 13 | 158 |
 
 Detail per CVE, paket terdampak (dengan asal paket), dan riwayat: **[CVE-History.md](CVE-History.md)**
 <!-- cve-summary:end -->
