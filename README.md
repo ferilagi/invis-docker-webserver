@@ -13,7 +13,7 @@ Diperbarui otomatis: **2026-12-07** (workflow `security-scan.yml`, sumber: `CVE-
 Detail per CVE, paket terdampak (dengan asal paket), dan riwayat: **[CVE-History.md](CVE-History.md)**
 <!-- cve-summary:end -->
 
-Based on php:8.4.27-fpm-alpine3.23, node:26.12.1-alpine3.23 (nodejs is needed by a lot of php frameworks),
+Based on php:8.4.28-fpm-alpine3.23, node:26.14.0-alpine3.23 (nodejs is needed by a lot of php frameworks),
 
 - Since `php8.4.1_node23.3.0`, PHP `brotli` module is added and `swoole` module is removed (it doesn't support 8.4 by now).
 - Since `php8.3.6_node22.1.0`, PHP `imagick` module is added.
