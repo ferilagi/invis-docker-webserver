@@ -1,6 +1,6 @@
-FROM node:26.12.1-alpine3.23 AS nodejs
+FROM node:26.14.0-alpine3.23 AS nodejs
 
-FROM ferilagi/webserver:php8.4.27
+FROM ferilagi/webserver:php8.4.28
 
 LABEL org.opencontainers.image.authors="Nahdammar(nahdammar@gmail.com)"
 LABEL org.opencontainers.image.url="https://www.github.com/ferilagi/invis-docker-webserver"
